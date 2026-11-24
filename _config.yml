@@ -6,6 +6,8 @@ description: Econ Ph.D. Student, FGV/EPGE
 logo: /assets/img/profile.jpg
 # Built-in Jekyll Markdown engine (default on GitHub Pages)
 markdown: kramdown
-# Files that must not be published as pages (README is only for the repository)
+# Files that must not be published as pages (README and STATUS are only for the repository)
 exclude:
   - README.md
+  # Project notes (session log and next steps)
+  - STATUS.md

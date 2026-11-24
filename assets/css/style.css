@@ -94,6 +94,15 @@ h2 { /* Section headings such as Working Papers */
 .paper details { margin-top: 6px; } /* Space above the abstract toggle */
 .paper summary { cursor: pointer; color: var(--accent); } /* Clickable "Abstract" toggle */
 .paper details p { margin: 8px 0 0; } /* Abstract paragraph spacing */
+.paper figure { margin: 16px 0 24px; } /* Vertical space around each figure */
+.paper figure img { display: block; width: 100%; height: auto; } /* Fit images to the column and keep proportions */
+.paper figure.narrow { max-width: 600px; } /* Limit the width of tall table images */
+.paper figcaption { color: var(--muted); font-size: 0.85rem; } /* Small gray caption below each image */
+
+.table-scroll { overflow-x: auto; } /* Allow wide tables to scroll on phones */
+.table-scroll table { width: 100%; border-collapse: collapse; font-size: 0.85rem; } /* Full-width compact table */
+.table-scroll caption { text-align: left; font-weight: 600; margin-bottom: 4px; } /* Table title aligned to the left */
+.table-scroll th, .table-scroll td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; } /* Cell borders and spacing */
 
 .cv-frame { /* Embedded CV viewer */
   width: 100%; /* Use the full column width */
