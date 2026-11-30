@@ -27,16 +27,6 @@ permalink: /research/
       <a href="{{ '/assets/img/research/minwage-descriptives.png' | relative_url }}" target="_blank"><img src="{{ '/assets/img/research/minwage-descriptives.png' | relative_url }}" alt="Descriptive statistics of treatment and control workers at baseline, before and after the policy"></a>
       <figcaption>Descriptive statistics for treatment (Paraná) and control (bordering municipalities) workers: baseline, pre-policy and post-policy.</figcaption>
     </figure>
-    <div class="table-scroll">
-      <table>
-        <caption>Sample construction</caption>
-        <tr><th>Step</th><th>Observations after the step</th></tr>
-        <tr><td>1. Private-sector jobs in RAIS, in occupations covered by the policy</td><td>Not reported</td></tr>
-        <tr><td>2. Workers employed at baseline and earning below their wage floor</td><td>Not reported</td></tr>
-        <tr><td>3. Drop workers with inconsistent observations or measurement errors</td><td>Not reported</td></tr>
-        <tr><td>4. Jobs in Paraná border municipalities and their neighbors in Mato Grosso do Sul and Santa Catarina (pairs with São Paulo excluded)</td><td>17,167 workers (7,996 treated, 9,171 control); 206,004 worker-semesters in a balanced panel</td></tr>
-      </table>
-    </div>
   </details>
 </div>
 
@@ -61,15 +51,6 @@ permalink: /research/
       <a href="{{ '/assets/img/research/voting-descriptives.png' | relative_url }}" target="_blank"><img src="{{ '/assets/img/research/voting-descriptives.png' | relative_url }}" alt="Pre-treatment characteristics of switching schools and never-switching comparison schools"></a>
       <figcaption>Means (standard deviations) before matching. Treated: schools switching method (Appt.→Elec. and Elec.→Appt.), measured before the first change. Comparison: schools that never switch (Always Appt. and Always Elec.), measured over all years.</figcaption>
     </figure>
-    <div class="table-scroll">
-      <table>
-        <caption>Sample construction</caption>
-        <tr><th>Step</th><th>Appointment → election</th><th>Election → appointment</th></tr>
-        <tr><td>1. Public schools in the Prova Brasil panel, 2007–2017</td><td colspan="2">Not reported</td></tr>
-        <tr><td>2. Keep schools whose first transition is between appointment and election, plus never-switchers (switching schools / never-switching schools)</td><td>6,811 / 22,893</td><td>4,713 / 5,345</td></tr>
-        <tr><td>3. Keep switchers with management and selection method observed two years before the switch, and match them to eligible never-switchers (switchers / matched comparison schools)</td><td>3,571 / 2,897</td><td>2,733 / 1,865</td></tr>
-      </table>
-    </div>
   </details>
 </div>
 
