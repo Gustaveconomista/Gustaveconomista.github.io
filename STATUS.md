@@ -14,6 +14,7 @@ Academic website (Jekyll on GitHub Pages): https://gustaveconomista.github.io/
 
 ## Recent sessions
 
+- 2026-12-02: Gustavo edited `README.md` in the browser ("visiting Columbia" -> "visiting Columbia University"), which does not appear on the site. Pulled that commit and made the same change in the Home bio (`index.md`). Not yet committed/pushed.
 - 2026-11-30: replaced the research-interests sentence in the Home bio (`index.md`) with "My research uses applied microeconometric methods and causal inference to study questions in political economy and public policy." Removed the sample-construction tables from both Working Papers in `research.md` (at Gustavo's request). Committed and pushed to `main` (d958fd0).
 - 2026-11-24: added abstract, two result figures, treatment/control table and sample-construction table to both Working Papers. Created this file and excluded it from the site. Committed and pushed to `main`; page not previewed locally.
 - 2026-11-10: copied README changes to `research.md` (new "Voting for Managers" link; removed two Working Project links).
@@ -21,5 +22,7 @@ Academic website (Jekyll on GitHub Pages): https://gustaveconomista.github.io/
 
 ## Next steps
 
+- Commit and push the `index.md` change so it goes live.
+- Edit site text in `index.md` / `research.md`, not `README.md` (README's bio is now out of date vs. `index.md`).
 - Check the published Research page (images, tables, phone layout).
 - Decide whether to add abstracts and figures for the Working Projects.

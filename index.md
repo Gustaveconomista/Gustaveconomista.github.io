@@ -8,7 +8,7 @@ permalink: /
   <img src="{{ site.logo | relative_url }}" alt="Gustavo de Oliveira">
   <div markdown="1">
 
-I am a Ph.D. student at <a href="https://epge.fgv.br/pt/pos-graduacao/doutorado-mestrado/descricao" target="_blank">Brazilian School of Economics and Finance FGV EPGE</a>, currently visiting Columbia. My research uses applied microeconometric methods and causal inference to study questions in political economy and public policy.
+I am a Ph.D. student at <a href="https://epge.fgv.br/pt/pos-graduacao/doutorado-mestrado/descricao" target="_blank">Brazilian School of Economics and Finance FGV EPGE</a>, currently visiting Columbia University. My research uses applied microeconometric methods and causal inference to study questions in political economy and public policy.
 
 **<a href="https://drive.google.com/file/d/102yIOFDHL__P3KDbRltN1mnPR-sl3tlK/view?usp=sharing" target="_blank">CV</a>** / **<a href="http://lattes.cnpq.br/8605662544752279" target="_blank">Lattes</a>**
 
