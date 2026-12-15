@@ -22,9 +22,9 @@ CPANPEC: Macroeconomics (2022-2024)
 ### Research
 #### Working Papers
 
-**<a href="https://drive.google.com/file/d/1bYOYcPh78m91IQhCZ0pspNzxWsyKpP1Z/view?usp=drive_link" target="_blank">Effects of the Minimum Wage on the Labor Market: New Evidence from State Wage Floors</a>** with Paulo Vaz and Carlos Corseuil
+**<a href="https://www.dropbox.com/scl/fi/u63ftcfi7e95i27k0vgpv/Paper___State_Wage_Floors.pdf?rlkey=v2fr56ot1w2caznw37phfmli6&dl=0" target="_blank">Effects of the Minimum Wage on the Labor Market: New Evidence from State Wage Floors</a>** with Paulo Vaz and Carlos Corseuil
 
-**<a href="https://drive.google.com/file/d/1F7IBe0Shfsr-_YE2a7ROAmEBJPH1nrK8/view?usp=drive_link" target="_blank">Voting for Managers: Selection Methods in Public Schools</a>** with Guilherme Cota, Andrea Flores and Marcos Salgado
+**<a href="https://www.dropbox.com/scl/fi/lbsxuh3xx3rgc47s0mjiy/School_Principals.pdf?rlkey=95ztn0ht8pdbgi4pk74ll813p&dl=0" target="_blank">Voting for Managers: Selection Methods in Public Schools</a>** with Guilherme Cota, Andrea Flores and Marcos Salgado
 
 #### Working Projects
 

@@ -7,7 +7,7 @@ permalink: /research/
 ## Working Papers
 
 <div class="paper">
-  <div class="paper-title"><a href="https://drive.google.com/file/d/1bYOYcPh78m91IQhCZ0pspNzxWsyKpP1Z/view?usp=drive_link" target="_blank">Effects of the Minimum Wage on the Labor Market: New Evidence from State Wage Floors</a></div>
+  <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/u63ftcfi7e95i27k0vgpv/Paper___State_Wage_Floors.pdf?rlkey=v2fr56ot1w2caznw37phfmli6&dl=0" target="_blank">Effects of the Minimum Wage on the Labor Market: New Evidence from State Wage Floors</a></div>
   <div class="paper-meta">with Paulo Vaz and Carlos Corseuil</div>
   <details>
     <summary>Abstract</summary>
@@ -31,11 +31,11 @@ permalink: /research/
 </div>
 
 <div class="paper">
-  <div class="paper-title"><a href="https://drive.google.com/file/d/1F7IBe0Shfsr-_YE2a7ROAmEBJPH1nrK8/view?usp=drive_link" target="_blank">Voting for Managers: Selection Methods in Public Schools</a></div>
+  <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/lbsxuh3xx3rgc47s0mjiy/School_Principals.pdf?rlkey=95ztn0ht8pdbgi4pk74ll813p&dl=0" target="_blank">Voting for Managers: Selection Methods in Public Schools</a></div>
   <div class="paper-meta">with Guilherme Cota, Andrea Flores and Marcos Salgado</div>
   <details>
     <summary>Abstract</summary>
-    <p>This paper examines democratic elections as an alternative to political appointments for selecting school principals in Brazil, where 13.7 million public school students attend schools with elected principals. Using longitudinal data from 2007–2017 and a staggered difference-in-differences design, we exploit within-school variation from schools that switch selection methods over time. In schools adopting elections, management improves by 0.093 standard deviations within six years from the switch, while it deteriorates by 0.148 in schools abandoning elections for political appointment. This effect is driven less by who is hired than by who stays, as elections reduce turnover and tie replacement more closely to management. Merit-based selection also improves management relative to appointment, but the gains are smaller and relatively short-lived.</p>
+    <p>This paper examines democratic elections as an alternative to political appointments for selecting school principals in Brazil, where 12.8 million public school students attend schools with elected principals. Using longitudinal data from 2007–2017 and a staggered difference-in-differences design, we exploit within-school variation from schools that switch selection methods over time. In schools adopting elections, management improves by 0.093 standard deviations within six years from the switch, while it deteriorates by 0.148 in schools abandoning elections for political appointment. Elections reduce turnover and tie replacement more closely to management. Conditional on turnover at the transition in both switching and comparison schools, management gains are larger among replacements than among retained principals; this comparison describes heterogeneity rather than a causal effect of replacement. Merit-based selection also improves management relative to appointment, but the gains are smaller and relatively short-lived.</p>
   </details>
   <details>
     <summary>Main results and descriptive statistics</summary>
